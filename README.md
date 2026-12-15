@@ -1,4 +1,4 @@
-# PR-7 - Modular Package
+# PR-7 - Modular Packager
 
 <div align="center">
 
